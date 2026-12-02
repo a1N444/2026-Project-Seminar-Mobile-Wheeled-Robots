@@ -1,0 +1,59 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: SLAM
+      Enabled: true
+      Alpha: 1
+      Color Scheme: map
+      Topic:
+        Value: /map
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Value: true
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: Pose
+      Enabled: true
+      Shape: Arrow
+      Arrow Color: 230; 105; 30
+      Shaft Length: 0.35
+      Shaft Radius: 0.035
+      Head Length: 0.14
+      Head Radius: 0.075
+      Covariance:
+        Value: false
+      Topic:
+        Value: /pose
+        Depth: 5
+      Value: true
+  Enabled: true
+  Global Options:
+    Fixed Frame: map
+    Background Color: 64; 64; 64
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Target Frame: <Fixed Frame>
+      Scale: 78
+      X: 0
+      Y: 2
+      Angle: 0
+Window Geometry:
+  Width: 850
+  Height: 730
+  Hide Left Dock: true
+  Hide Right Dock: true
