@@ -1,0 +1,30 @@
+[drive-12] [INFO] [1797450776.156368427] [experiment]: Sending 9 poses to Nav2
+[controller_server-7] [INFO] [1797450776.190218550] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-7] [INFO] [1797450779.291870758] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450782.291841884] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450785.327902803] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450788.427929623] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450791.427924409] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450794.427888839] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450797.527894316] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450800.527928845] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450803.527903074] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450806.627955391] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450809.627919630] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450812.627928825] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450815.660504928] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450818.660466019] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450821.760473677] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450824.760478541] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450827.760482211] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450830.860453439] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450833.860499282] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450836.860515808] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450839.860497011] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450842.960554256] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450845.988002221] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450846.188065302] [controller_server]: Reached the goal!
+[bt_navigator-10] [INFO] [1797450846.214311809] [bt_navigator]: Goal succeeded
+[drive-12] [INFO] [1797450846.240119604] [experiment]: Passed 9/9 goals in 69.06 s, contact steps: 0, success: True
+[webots_controller_TurtleBot3Burger-4] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[webots_controller_TurtleBot3Burger-4] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
