@@ -1,0 +1,28 @@
+[drive-12] [INFO] [1797450690.763758563] [experiment]: Sending 9 poses to Nav2
+[controller_server-7] [INFO] [1797450690.798024111] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-7] [INFO] [1797450693.916147405] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450696.916134754] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450699.916155050] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450703.016192362] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450706.016121221] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450709.116168759] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450712.116137490] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450715.116156899] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450718.216109347] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450721.216194524] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450724.252290753] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450727.252266890] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450730.252206877] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450733.352278968] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450736.352283680] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450739.352259807] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450742.352245641] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450745.452267155] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450748.452238461] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450751.452214602] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450754.476115034] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450757.576276068] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450760.576169824] [controller_server]: Passing new path to controller.
+[controller_server-7] [INFO] [1797450760.676195322] [controller_server]: Reached the goal!
+[bt_navigator-10] [INFO] [1797450760.702703955] [bt_navigator]: Goal succeeded
+[drive-12] [INFO] [1797450760.727923747] [experiment]: Passed 9/9 goals in 68.99 s, contact steps: 0, success: True

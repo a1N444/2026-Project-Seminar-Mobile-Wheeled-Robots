@@ -1,0 +1,87 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Map
+      Enabled: true
+      Alpha: 1
+      Topic:
+        Value: /map
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Value: true
+    - Class: rviz_default_plugins/LaserScan
+      Name: LiDAR
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 205; 75; 25
+      Style: Points
+      Size (Pixels): 3
+      Topic:
+        Value: /scan
+        Depth: 5
+        Reliability Policy: Best Effort
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: NavFn
+      Enabled: true
+      Color: 35; 92; 211
+      Line Style: Billboards
+      Line Width: 0.045
+      Topic:
+        Value: /plan
+        Depth: 5
+      Value: true
+    - Class: rviz_default_plugins/Path
+      Name: DWB
+      Enabled: true
+      Color: 12; 180; 75
+      Line Style: Billboards
+      Line Width: 0.13
+      Offset: {X: 0, Y: 0, Z: 0.01}
+      Topic:
+        Value: /local_plan
+        Depth: 5
+      Value: true
+    - Class: rviz_default_plugins/PoseWithCovariance
+      Name: AMCL
+      Enabled: true
+      Shape: Arrow
+      Shaft Length: 0.18
+      Shaft Radius: 0.045
+      Head Length: 0.12
+      Head Radius: 0.10
+      Covariance:
+        Value: false
+      Topic:
+        Value: /amcl_pose
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+      Value: true
+  Enabled: true
+  Global Options:
+    Fixed Frame: map
+    Background Color: 50; 56; 64
+    Frame Rate: 20
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Target Frame: <Fixed Frame>
+      Scale: 88
+      X: 0
+      Y: 0
+      Angle: 0
+Window Geometry:
+  Width: 760
+  Height: 740
+  Hide Left Dock: true
+  Hide Right Dock: true
